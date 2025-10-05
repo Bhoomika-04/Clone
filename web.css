@@ -1,0 +1,69 @@
+.image{
+    background-image: url(images/girl.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: fit-100px;
+}
+.Portfolio{
+   
+    color: white;
+    display: inline-block;
+}
+.home
+{
+    color: white;
+    display: inline-block;
+    margin-left: 40px;
+}
+.about{
+    color: white;
+    display: inline-block;
+    margin-left:40px;
+}
+.Servies{
+    color: white;
+    display: inline-block;
+    margin-left:40px;
+}
+.Aervies{
+    color: white;
+    display: inline-block;
+    margin-left:40px;
+}
+.Contact{
+    color: white;
+    display: inline-block;
+    margin-left:40px;
+}
+.Login{
+    color: white;
+    display: inline-block;
+    margin-left:150px;
+}
+.Regsiter{
+    color: white;
+    display: inline-block;
+    margin-left:20px;
+}
+.hello{
+    color: white;
+    margin-left: 100px;
+    margin-top: 100px;
+    margin-bottom: 0px;
+    font-size:40px;
+}
+.content{
+    color:white;
+    margin-left: 100px;
+    margin-bottom: 0px;
+}
+.text{
+    background-color: white;
+    display: inline-block;
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: 100px;
+}
+
+
+
